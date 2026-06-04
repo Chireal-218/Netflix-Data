@@ -1,0 +1,3 @@
+$env:PATH += ";C:\Users\Chireal\AppData\Roaming\Python\Python314\Scripts"
+cd "C:\Users\Chireal\Desktop\Kaggle\Netflix Data"
+streamlit run dashboard.py
